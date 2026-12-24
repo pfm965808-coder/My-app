@@ -1,0 +1,6 @@
+{
+  "name": "Samia AI",
+  "description": "Multilingual 3D AI voice assistant with camera vision, live search, Maps, reminders, and privacy-first device controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
